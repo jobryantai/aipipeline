@@ -32,3 +32,6 @@ pipeline_output/
 Thumbs.db
 .DS_Store
 *.wav
+*.ckpt
+*.safetensors
+*.m4a
